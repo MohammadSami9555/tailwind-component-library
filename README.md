@@ -1,36 +1,150 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌈 Tailwind Component Library – Next.js
 
-## Getting Started
+A modern, reusable **UI Component Library** built using **Next.js 14 (App Router)** and **Tailwind CSS**.  
+This project showcases beautifully designed UI components that can be copied and used directly in other React/Next.js projects.
 
-First, run the development server:
+This is similar to 👉 Tailwind UI / ShadCN / DaisyUI style mini design-system.
 
-```bash
+---
+
+## 🚀 Live Demo
+
+(Your Vercel Link Here)
+
+---
+
+## ⭐ Features
+
+✔ Built with **Next.js + Tailwind CSS**  
+✔ Fully responsive components  
+✔ Reusable UI blocks  
+✔ Clean, modern design  
+✔ Component gallery page  
+✔ Copy-paste ready code  
+✔ Dark mode friendly styles  
+✔ Searchable component showcase  
+✔ Toast notifications  
+✔ Minimal and fast ⚡  
+
+---
+
+## 🧩 Components Included
+
+### ✅ Basic Components
+- Buttons
+- Cards
+- Alerts
+- Badges / Chips
+
+### ✅ Interactive Components
+- Modal
+- Tabs
+- Accordion
+- Toast Notifications
+
+### ✅ Form Components
+- Text Input
+- Email Input
+- Password (show/hide)
+- Textarea
+- Select dropdown
+
+### ✅ Layout
+- Navbar
+- Components Gallery Page
+
+---
+
+## 🗂 Project Structure
+
+app/
+├─ components/
+│ ├─ Button.tsx
+│ ├─ Card.tsx
+│ ├─ Alert.tsx
+│ ├─ Modal.tsx
+│ ├─ Tabs.tsx
+│ ├─ Accordion.tsx
+│ ├─ Inputs.tsx
+│ ├─ Badges.tsx
+│ ├─ Toast.tsx
+│
+├─ components-page/
+│ └─ page.tsx ➜ Components Gallery
+│
+├─ page.tsx ➜ Home
+├─ layout.tsx
+
+
+
+---
+
+## 🛠️ Installation & Setup
+
+### 1️⃣ Clone the repo
+
+git clone https://github.com/MohammadSami9555/tailwind-component-library.git
+cd tailwind-component-library
+
+
+### 2️⃣ Install dependencies
+npm install
+
+
+### 3️⃣ Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Project runs at 👉 http://localhost:3000
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 🎨 Tech Stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- ⚛ Next.js 14 (App Router)
+- 🎨 Tailwind CSS
+- 💎 TypeScript (optional)
+- ⚡ React Server Components
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## ♿ Accessibility (A11y)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+This project is built with accessibility in mind:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+✔ Keyboard friendly components  
+✔ Semantic HTML elements  
+✔ ARIA attributes in interactive UI  
+✔ Visible focus states  
+✔ Screen-reader support  
+
+Modal, Tabs and Accordion support **keyboard navigation**.
+
+---
+
+## 📚 How to use components in your project
+
+1️⃣ Copy component file from `app/components`  
+2️⃣ Paste it into your React/Next.js project  
+3️⃣ Import and use:
+
+```tsx
+import Button from "@/components/Button";
+
+<Button label="Primary" variant="primary" />
+
+🚀 Deployment
+
+This project is fully compatible with Vercel deployment.
+
+Steps:
+
+Push code to GitHub
+
+Open https://vercel.com
+
+Import repo
+
+Click Deploy
+
